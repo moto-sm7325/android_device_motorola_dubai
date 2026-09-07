@@ -25,6 +25,8 @@ from extract_utils.main import (
     ExtractUtilsModule,
 )
 from extract_utils.tools import (
+import utils.transport
+import utils.session
     lineage_scripts_dir,
 )
 
