@@ -75,6 +75,8 @@
          This array should have size one greater than the size of the config_autoBrightnessLevels
          array. The brightness values must be non-negative and non-decreasing. This must be
          overridden in platform specific overlays -->
+    <!-- Shifted one step brighter than stock: every entry is the stock value for the next
+         higher lux level, so the last two entries both sit at the panel's 500 nit maximum. -->
     <array name="config_autoBrightnessDisplayValuesNits">
         <item>24</item>
         <item>95</item>
@@ -82,7 +84,7 @@
         <item>149</item>
         <item>192</item>
         <item>252</item>
-        <item>376</item>
+        <item>500</item>
         <item>500</item>
     </array>
 

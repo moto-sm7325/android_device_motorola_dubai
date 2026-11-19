@@ -23,4 +23,19 @@
 
     <!-- Default paddings for content around the corners. -->
     <dimen name="rounded_corner_content_padding">14dp</dimen>
+
+    <!-- Default screen brightness, from stock (97/254 of the setting range). -->
+    <item name="config_screenBrightnessSettingDefaultFloat" format="float" type="dimen">0.38188976</item>
+
+    <!-- Minimum screen brightness, from stock (1/254 of the setting range).
+         Note that DisplayDeviceConfig ignores both min and max and falls back to the
+         deprecated integer values if either of them is still -2, so the maximum below
+         is required for this minimum to have any effect. -->
+    <item name="config_screenBrightnessSettingMinimumFloat" format="float" type="dimen">0.003937008</item>
+
+    <!-- Maximum screen brightness, from stock. -->
+    <item name="config_screenBrightnessSettingMaximumFloat" format="float" type="dimen">1.0</item>
+
+    <!-- Screen brightness when the screen dims before turning off, from stock. -->
+    <item name="config_screenBrightnessDimFloat" format="float" type="dimen">0.003937008</item>
 </resources>
