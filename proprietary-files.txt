@@ -270,6 +270,10 @@ vendor/etc/qdcm_calib_data_nt36672e_60_Hz_fhd_plus_video_mode_panel_without_DSC.
 vendor/etc/qdcm_calib_data_nt36672e_fhd_plus_120Hz_Video_panel.xml
 vendor/etc/qdcm_calib_data_nt36672e_fhd_plus_144Hz_video_panel.xml
 
+# Face
+vendor/bin/hw/android.hardware.biometrics.face@1.0-service.faceauth
+vendor/etc/init/android.hardware.biometrics.face@1.0-service.faceauth.rc
+
 # Fingerprint
 vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-service-ets
 vendor/etc/init/android.hardware.biometrics.fingerprint@2.1-service-ets.rc
@@ -322,6 +326,9 @@ vendor/firmware/st21nfc_fw7.bin
 
 # OEM
 vendor/etc/vhw.xml
+
+# Secure processor
+vendor/bin/hw/vendor.qti.hardware.secureprocessor@1.0
 
 # Sensors
 vendor/lib64/sensors.moto.so

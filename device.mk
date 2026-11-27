@@ -49,6 +49,10 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     DubaiCameraService
 
+# Face HAL
+PRODUCT_PACKAGES += \
+    android.hardware.biometrics.face-service.motorola
+
 # Fingerprint
 PRODUCT_PACKAGES += \
     android.hardware.biometrics.fingerprint@2.3-service.dubai
